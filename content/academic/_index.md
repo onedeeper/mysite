@@ -14,7 +14,7 @@ description: ""
 - **[Yet Another Deep Learning Explanation](/dl.html)**
 - **[Updating Priors with Bayesian Inference](/Updating_priors.html)**
 - **[A reproducability checklist for computational science](/reproduce.html)**
-- **[Standard Error](/Standard%20Error.html)**
+- **[Standard Error](/standard_error.html)**
 - **[How the posterior got its width - A visual story about uncertainty in Bayesian models](/posterior_width.html)**
 - **[How The Linear Regression Got Its Bowtie](/lin_reg_uncert_fin.html)**
 - **[Neural Ordinary Differential Equations for Simulating Metabolic Pathway Dynamics from Time-Series Multiomics Data](https://arxiv.org/abs/2512.08732)**
