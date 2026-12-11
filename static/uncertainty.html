@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>An Index On Uncertainty</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tufte-css/1.8.0/tufte.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+<style>body { padding: 2rem 0; } article { counter-reset: sidenote-counter; } section { display: flow-root; } pre { width: 55%; overflow-x: auto; } .math-display { width: 55%; margin: 1.5em 0; overflow-x: auto; text-align: center; } figure { display: table; text-align: center; } figcaption { display: table-caption; caption-side: bottom; float: none; max-width: 100%; margin-right: 0; margin-top: 0.4em; font-size: 0.875rem; text-align: center; } a.figure-ref, a.table-ref { text-decoration: none; background: none; text-shadow: none; color: inherit; border-bottom: 1px solid #999; } a.figure-ref:hover, a.table-ref:hover { border-bottom-color: #333; } caption { caption-side: top; text-align: left; padding: 0.4em 0; font-size: 0.875rem; } article img { cursor: zoom-in; } .lightbox-overlay { position:fixed; inset:0; background:rgba(0,0,0,.9); display:flex; align-items:center; justify-content:center; z-index:500; cursor:zoom-out; } .lightbox-img { max-width:90vw; max-height:90vh; object-fit:contain; user-select:none; -webkit-user-select:none; } ol .sidenote, ol .marginnote, ul .sidenote, ul .marginnote { margin-right:-85%; width:61%; } .table-wrapper { width:55%; margin:1.5em 0; overflow-x:auto; } table { border-collapse:collapse; width:100%; } th { text-align:left; padding:0.5em 0.75em; border-bottom:2px solid #333; font-weight:600; } td { padding:0.4em 0.75em; border-bottom:1px solid #ddd; } @media print { .table-wrapper { width:100%; } }
+a.citation { text-decoration: none; color: inherit; background: none; text-shadow: none; }
+a.citation:hover { text-decoration: underline; }
+.citation-error { color: #c00; border-bottom: 1px dashed #c00; }
+.references { clear: both; border-top: 1px solid #ccc; margin-top: 3rem; padding-top: 1.5rem; width: 55%; }
+.references h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+.references-list { padding-left: 1.5em; }
+.references-list li { margin-bottom: 0.75em; line-height: 1.5; overflow-wrap: anywhere; }
+.references-list a { word-break: break-all; background: none; text-shadow: none; text-decoration: underline; }
+div.table-wrapper { font-family: inherit; }
+.table-wrapper a:link, .table-wrapper a:visited { background: none; text-shadow: none; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+@media (max-width: 760px) { .table-wrapper { width: 100%; } } </style>
+</head>
+<body>
+<article>
+<h1 data-line="0">An Index On  Uncertainty</h1>
+<section>
+<div class="epigraph" data-line="3"><blockquote><p><em>Despair is only for those who see the end beyond all doubt.</em></p><footer>J.R.R. Tolkien, <em>The Fellowship of the Ring</em></footer></blockquote></div>
+<p data-line="6">Here we sit, in the now, a product of the past and visions we had of the future. Yet it is only a single realization, one of the possible many. Some were more likely than others. None were guaranteed. Uncertainty is the single brush with which we paint all our futures.</p>
+<p data-line="8">Here I catalog my study of uncertainty, and the statistical tools that have been developed over the centuries to identify, name, measure, and account for uncertainty in our best laid plans.</p>
+</section>
+<section>
+<h2 data-line="10">The posts</h2>
+<div class="table-wrapper" data-line="12"><table>
+<thead><tr><th>#</th><th>Post</th><th>The question</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="/standard_error.html">How the average got its error bar</a></td><td>What is a standard error, and why does the CLT make it work?</td></tr>
+<tr><td>2</td><td><a href="/lin_reg_uncert_fin.html">How the linear regression got its bowtie</a></td><td>Confidence vs prediction intervals; aleatoric vs epistemic in a regression</td></tr>
+<tr><td>3</td><td><a href="/Updating_priors.html">Updating priors with Bayesian inference</a></td><td>How does data move a prior?</td></tr>
+<tr><td>4</td><td><a href="/posterior_width.html">How the posterior got its width</a></td><td>Why does Bayesian uncertainty widen where data is sparse?</td></tr>
+</tbody>
+</table></div>
+<p data-line="19"><a href="/">udesh.io</a> · <a href="https://onedeeper.substack.com">One Deeper</a></p>
+</section>
+</article>
+<script>(function(){var lb=document.createElement('div');lb.className='lightbox-overlay';lb.style.display='none';var im=document.createElement('img');im.className='lightbox-img';lb.appendChild(im);document.body.appendChild(lb);var s=1,tx=0,ty=0,dr=false,dd=false,x0,y0,tx0,ty0;function u(){im.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+')';}document.querySelector('article').addEventListener('click',function(e){if(e.target.tagName==='IMG'){s=1;tx=0;ty=0;im.style.transform='';im.src=e.target.src;lb.style.display='flex';}});lb.addEventListener('click',function(){if(!dd)lb.style.display='none';});lb.addEventListener('wheel',function(e){e.preventDefault();s=Math.max(.5,Math.min(10,s*(e.deltaY>0?.9:1.1)));u();},{passive:false});im.addEventListener('mousedown',function(e){e.preventDefault();dr=true;dd=false;x0=e.clientX;y0=e.clientY;tx0=tx;ty0=ty;});document.addEventListener('mousemove',function(e){if(!dr)return;if(Math.abs(e.clientX-x0)>3||Math.abs(e.clientY-y0)>3)dd=true;tx=tx0+(e.clientX-x0);ty=ty0+(e.clientY-y0);u();});document.addEventListener('mouseup',function(){dr=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.style.display='none';});})()</script>
+</body>
+</html>

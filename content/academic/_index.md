@@ -11,6 +11,7 @@ description: ""
 ## Other
 
 - **[Inductive Models for Artificial Intelligence Systems are Insufficient without Good Explanations](https://arxiv.org/abs/2401.09011)**
+- **[An Index On Uncertainty](/uncertainty.html)**
 - **[Yet Another Deep Learning Explanation](/dl.html)**
 - **[Updating Priors with Bayesian Inference](/Updating_priors.html)**
 - **[A reproducability checklist for computational science](/reproduce.html)**
